@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64a78696267c90f46a11307664a7ce61, type: 3}
+  m_Name: UDIM_Creator
+  m_EditorClassIdentifier: 
+  platformMaxResolution: 16384
+  udimDataMode: 0
+  AutoSetImporter: 1
+  SavingDebug: 0
+  multiTextureMode: png
+  Textures:
+  - {fileID: 2800000, guid: eff3d57b50d27c74aa42f8a1f50d02ed, type: 3}
+  - {fileID: 2800000, guid: 4c698f3839dc5424fbab960f4afc9c1a, type: 3}
+  - {fileID: 2800000, guid: 018b8d1979d43894fa6bb3a08455d1bb, type: 3}
+  - {fileID: 2800000, guid: 05e0fdd832587b245997d4f363c727c8, type: 3}
+  - {fileID: 2800000, guid: df3cf17fcbc01de40af9f25c2ce564db, type: 3}
+  - {fileID: 2800000, guid: 2cf9945fe9178544797060949994487f, type: 3}
+  - {fileID: 2800000, guid: a9d0106b5e84bd74e908fbbd2124e163, type: 3}
+  - {fileID: 2800000, guid: 46fe6f7f00f281c4bb03cda2a4a73b26, type: 3}
+  - {fileID: 2800000, guid: d47d15255f84b814db8c1144d2bc383f, type: 3}
+  - {fileID: 2800000, guid: 275321418f31856478efa84c38da7868, type: 3}
+  - {fileID: 2800000, guid: 70d234e68ea68c54baefdf77035eabe4, type: 3}
+  - {fileID: 2800000, guid: 93b2bc3f0dc599543b115177f1bdab01, type: 3}
+  UdimGroups:
+  - KeyName: 0_wire_143224087_BaseMap
+    path: Assets/Sample/UDIM/Textures/0_wire_143224087_BaseMap
+    IsNormal: 0
+    MinOrMaxResolution: 1
+    TextureList:
+    - {fileID: 2800000, guid: eff3d57b50d27c74aa42f8a1f50d02ed, type: 3}
+    - {fileID: 2800000, guid: 4c698f3839dc5424fbab960f4afc9c1a, type: 3}
+    - {fileID: 2800000, guid: 018b8d1979d43894fa6bb3a08455d1bb, type: 3}
+    - {fileID: 2800000, guid: 05e0fdd832587b245997d4f363c727c8, type: 3}
+    Arrange2D: {x: 2, y: 2}
+  - KeyName: 0_wire_143224087_MaskMap
+    path: Assets/Sample/UDIM/Textures/0_wire_143224087_MaskMap
+    IsNormal: 0
+    MinOrMaxResolution: 1
+    TextureList:
+    - {fileID: 2800000, guid: df3cf17fcbc01de40af9f25c2ce564db, type: 3}
+    - {fileID: 2800000, guid: 2cf9945fe9178544797060949994487f, type: 3}
+    - {fileID: 2800000, guid: a9d0106b5e84bd74e908fbbd2124e163, type: 3}
+    - {fileID: 2800000, guid: 46fe6f7f00f281c4bb03cda2a4a73b26, type: 3}
+    Arrange2D: {x: 2, y: 2}
+  - KeyName: 0_wire_143224087_Normal
+    path: Assets/Sample/UDIM/Textures/0_wire_143224087_Normal
+    IsNormal: 1
+    MinOrMaxResolution: 1
+    TextureList:
+    - {fileID: 2800000, guid: d47d15255f84b814db8c1144d2bc383f, type: 3}
+    - {fileID: 2800000, guid: 275321418f31856478efa84c38da7868, type: 3}
+    - {fileID: 2800000, guid: 70d234e68ea68c54baefdf77035eabe4, type: 3}
+    - {fileID: 2800000, guid: 93b2bc3f0dc599543b115177f1bdab01, type: 3}
+    Arrange2D: {x: 2, y: 2}
